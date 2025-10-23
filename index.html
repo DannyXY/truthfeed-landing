@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrustFeed - Stake-Curated Intelligence for Crypto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TRUSTFEED</div>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#stats">Protocol</a></li>
+            <li><a href="#whitepaper">Docs</a></li>
+        </ul>
+        <button id="connect-wallet" class="cta-button">Connect Wallet</button>
+    </nav>
+
+    <section class="hero">
+        <h1>Stake-curated intelligence network for crypto</h1>
+        <p>Build personalized trust networks by staking on credible sources. Earn rewards for quality curation. Access signal without the noise.</p>
+        <div class="hero-cta">
+            <button class="cta-primary" id="launch-app">Launch App</button>
+            <button class="cta-secondary" id="read-whitepaper">Read Whitepaper</button>
+        </div>
+    </section>
+
+    <section class="stats" id="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" id="total-staked">$2.4M</div>
+                <div class="stat-label">Total Value Staked</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="trust-networks">12,458</div>
+                <div class="stat-label">Trust Networks</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="content-attested">45,329</div>
+                <div class="stat-label">Content Attested</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="accuracy-rate">98.2%</div>
+                <div class="stat-label">Accuracy Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2 class="section-title">Protocol Features</h2>
+        <p class="section-subtitle">Decentralized curation infrastructure built on cryptoeconomic incentives and verifiable reputation.</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-number">[01]</div>
+                <h3>Stake-Weighted Curation</h3>
+                <p>Allocate tokens to sources you trust. Your economic commitments determine feed composition and content ranking algorithms.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-number">[02]</div>
+                <h3>Incentivized Attestation</h3>
+                <p>Early attestors of quality content earn protocol rewards. Accuracy-weighted distribution ensures alignment with truth-seeking behavior.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-number">[03]</div>
+                <h3>On-Chain Reputation</h3>
+                <p>Verifiable credential system stored on Intuition's knowledge graph. Reputation is portable, composable, and cannot be faked.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-number">[04]</div>
+                <h3>Sybil Resistance</h3>
+                <p>Economic skin in the game prevents manipulation. Staking requirements make fake account creation prohibitively expensive.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-number">[05]</div>
+                <h3>Composable Protocol</h3>
+                <p>Built on 0xIntuition's token-curated knowledge graph. Developers can query and build applications on shared intelligence infrastructure.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-number">[06]</div>
+                <h3>Transparent Governance</h3>
+                <p>Reputation-weighted voting system for protocol parameters. Community-driven development with verifiable on-chain decision making.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works" id="how">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Three-step process to transform information consumption</p>
+        
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">STEP_01</div>
+                <div class="step-content">
+                    <h3>Build Trust Network</h3>
+                    <p>Stake $TRUST tokens on influencers, analysts, and content sources you find credible. Your stakes create economic accountability and determine content weight in personalized feeds. Adjust allocations based on performance.</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">STEP_02</div>
+                <div class="step-content">
+                    <h3>Attest Content Quality</h3>
+                    <p>Stake on content quality before community consensus forms. Early accurate attestors receive proportional rewards from protocol inflation and late attestor stakes. Build reputation through consistent accuracy.</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">STEP_03</div>
+                <div class="step-content">
+                    <h3>Access Intelligence</h3>
+                    <p>Receive algorithmically-ranked feeds based on your trust graph. Query network insights, sentiment analysis, and emerging narratives. All data is verifiable on-chain with cryptographic provenance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-box">
+            <h2>Join the protocol</h2>
+            <p>Decentralized intelligence infrastructure for the crypto ecosystem. Build trust networks, earn curation rewards, access high-signal information.</p>
+            <button class="cta-primary" id="join-protocol">Launch Application</button>
+        </div>
+    </section>
+
+    <!-- TrustFeed App Modal -->
+    <div id="app-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>TrustFeed Protocol</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="app-tabs">
+                    <button class="tab-button active" data-tab="feed">Feed</button>
+                    <button class="tab-button" data-tab="trust">Trust Network</button>
+                    <button class="tab-button" data-tab="attest">Attest</button>
+                    <button class="tab-button" data-tab="profile">Profile</button>
+                </div>
+                
+                <div class="tab-content active" id="feed-tab">
+                    <div class="feed-container">
+                        <div class="feed-header">
+                            <h3>Personalized Intelligence Feed</h3>
+                            <div class="feed-controls">
+                                <select id="topic-filter">
+                                    <option value="">All Topics</option>
+                                    <option value="DeFi">DeFi</option>
+                                    <option value="AI">AI</option>
+                                    <option value="NFTs">NFTs</option>
+                                    <option value="Gaming">Gaming</option>
+                                </select>
+                                <button id="refresh-feed">Refresh</button>
+                            </div>
+                        </div>
+                        <div class="feed-items" id="feed-items">
+                            <!-- Feed items will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="trust-tab">
+                    <div class="trust-container">
+                        <div class="trust-header">
+                            <h3>Your Trust Network</h3>
+                            <button id="add-trust" class="cta-primary">Add Trust</button>
+                        </div>
+                        <div class="trust-list" id="trust-list">
+                            <!-- Trust relationships will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="attest-tab">
+                    <div class="attest-container">
+                        <div class="attest-header">
+                            <h3>Content Attestation</h3>
+                            <p>Stake on content quality to earn rewards</p>
+                        </div>
+                        <div class="attest-list" id="attest-list">
+                            <!-- Attestation opportunities will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="profile-tab">
+                    <div class="profile-container">
+                        <div class="profile-header">
+                            <h3>Your Profile</h3>
+                        </div>
+                        <div class="profile-stats">
+                            <div class="stat-card">
+                                <div class="stat-value" id="user-trust-score">0</div>
+                                <div class="stat-label">Trust Score</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value" id="user-reputation">0</div>
+                                <div class="stat-label">Reputation</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value" id="user-rewards">0 TRUST</div>
+                                <div class="stat-label">Total Rewards</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Trust Modal -->
+    <div id="add-trust-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add Trust Relationship</h2>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="add-trust-form">
+                    <div class="form-group">
+                        <label for="influencer-address">Influencer Address</label>
+                        <input type="text" id="influencer-address" placeholder="0x..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="stake-amount">Stake Amount (TRUST)</label>
+                        <input type="number" id="stake-amount" placeholder="100" min="10" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="trust-reason">Reason for Trust</label>
+                        <textarea id="trust-reason" placeholder="Why do you trust this source?"></textarea>
+                    </div>
+                    <button type="submit" class="cta-primary">Stake Trust</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 TrustFeed Protocol. Built on <a href="https://github.com/0xIntuition/intuition-contracts-v2" target="_blank">0xIntuition</a>.</p>
+            <div class="footer-links">
+                <a href="#" id="docs-link">Documentation</a>
+                <a href="https://github.com/0xIntuition/intuition-contracts-v2" target="_blank">GitHub</a>
+                <a href="#" id="discord-link">Discord</a>
+                <a href="#" id="twitter-link">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.ethers.io/lib/ethers-5.7.2.umd.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
